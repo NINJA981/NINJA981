@@ -239,9 +239,9 @@ A production store built for a real business, with real payments:
 
 <!-- LANG:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=1110176a">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=1110176a">
-  <img alt="Language share across public repos: TypeScript 71.4%, Python 16.1%, Kotlin 7.1%, JavaScript 4.7%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=1110176a" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=027185cc">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=027185cc">
+  <img alt="Language share across public repos: TypeScript 70.5%, Python 17.1%, Kotlin 7.0%, JavaScript 4.7%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=027185cc" width="100%">
 </picture>
 <!-- LANG:END -->
 
@@ -250,6 +250,7 @@ A production store built for a real business, with real payments:
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
+- **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: chore: add type annotations to live.latency\_probe.small · today
 - **[LeetX](https://github.com/NINJA981/LeetX)**: feat(update): in-popup update-available banner · 10 days ago
 <!-- ACTIVITY:END -->
 
