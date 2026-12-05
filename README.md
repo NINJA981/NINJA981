@@ -250,8 +250,8 @@ A production store built for a real business, with real payments:
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
-- **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: chore: add type annotations to live.latency\_probe.small · today
-- **[LeetX](https://github.com/NINJA981/LeetX)**: feat(update): in-popup update-available banner · 10 days ago
+- **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: feat(ui): unify dashboards into connected control center with modern UI · today
+- **[LeetX](https://github.com/NINJA981/LeetX)**: feat(update): in-popup update-available banner · 11 days ago
 <!-- ACTIVITY:END -->
 
 <details>
