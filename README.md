@@ -250,7 +250,7 @@ A production store built for a real business, with real payments:
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
-- **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: feat(ui): unify dashboards into connected control center with modern UI · today
+- **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: CR Agent: Clash Royale agent trained from random weights (PS-AI-02) · yesterday
 - **[LeetX](https://github.com/NINJA981/LeetX)**: feat(update): in-popup update-available banner · 11 days ago
 <!-- ACTIVITY:END -->
 
