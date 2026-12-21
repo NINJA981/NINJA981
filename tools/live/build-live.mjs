@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const USER = 'NINJA981';
 // Markup and shell are not what the language share is meant to show.
 const EXCLUDED_LANGS = new Set(['HTML', 'CSS', 'SCSS', 'Shell', 'Batchfile', 'Dockerfile', 'PowerShell', 'Makefile']);
-const SKIP_REPOS = new Set([USER.toLowerCase(), 'test', 'test-repo', 'leetcode-submissions']);
+const SKIP_REPOS = new Set([USER.toLowerCase(), 'test', 'test-repo', 'leetcode-submissions', 'karupatti']);
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..', '..');
 const README = join(ROOT, 'README.md');

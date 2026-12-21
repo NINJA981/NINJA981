@@ -69,7 +69,7 @@ def hero(theme):
 def numbers(theme):
     w, h = 1200, 188
     d = Doc(w, h, theme, "By the numbers",
-            "5 products built, 2,500+ automated tests across projects, 5 podium finishes, 1 client store.")
+            "5 products built, 2,500+ automated tests across projects, 5 podium finishes.")
     t = d.t
     cid = _frame(d, w, h, 20)
     _grid(d, w, h, cid)
@@ -77,9 +77,8 @@ def numbers(theme):
         ("5", "PRODUCTS BUILT", "ClassIQ to JARVIS"),
         ("2,500+", "AUTOMATED TESTS", "across my projects"),
         ("5", "PODIUM FINISHES", "hackathons and contests"),
-        ("1", "CLIENT STORE", "a real business, real payments"),
     ]
-    colw = w / 4
+    colw = w / len(items)
     for i, (num, lab, sub) in enumerate(items):
         cx = colw * i + colw / 2
         d.text(cx, 96, num, "fr", 70, t["text"], weight=700, anchor="middle", ls=-1)

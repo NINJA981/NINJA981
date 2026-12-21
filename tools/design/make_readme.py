@@ -79,14 +79,6 @@ work3 = [
          "<b>500+ unit tests on the core</b> · field testing in progress",
          ["Kotlin", "CameraX", "YOLOv8n", "LiteRT"], SITE),
 ]
-client = [
-    card("card-methagu", "A bilingual English and Tamil palm jaggery store with checkout and admin",
-         "Methagu Karuppatti <sup>client work</sup>",
-         "Bilingual (English and Tamil) palm jaggery store. Razorpay and cash on delivery, coupons, refunds, GST invoices, "
-         "admin analytics.",
-         "<b>Playwright E2E with accessibility checks · CSP, CSRF, rate limiting</b>",
-         ["Next.js", "Drizzle", "PostgreSQL", "Razorpay"], SITE),
-]
 
 readme = """<div align="center">
 
@@ -95,7 +87,7 @@ readme = """<div align="center">
 <b>Open to on-site internships · Chennai</b><br>
 B.E. CSE '29 at Sathyabama (CGPA 8.76) · Machine Learning Intern at BenX Solutions · Back End Developer at <a href="https://www.loopfound.in/">LoopFound</a>
 
-<a href="#selected-work">Selected work</a> · <a href="#how-it-works">How it works</a> · <a href="#client-work">Client work</a> · <a href="#stack">Stack</a> · <a href="#wins">Wins</a> · <a href="#live">Live</a> · <a href="#contact">Contact</a>
+<a href="#selected-work">Selected work</a> · <a href="#how-it-works">How it works</a> · <a href="#other-work">Other work</a> · <a href="#stack">Stack</a> · <a href="#wins">Wins</a> · <a href="#live">Live</a> · <a href="#contact">Contact</a>
 
 %(numbers)s
 
@@ -132,15 +124,9 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 </details>
 
 %(div)s
-## Client work
+## Other work
 
-A production store built for a real business, with real payments:
-
-<table>
-%(c1)s
-</table>
-
-**Also built:** [VADA](https://github.com/NINJA981/vada) (voice RAG with hybrid retrieval, benchmarked) · SafeCanteen (canteen pre-ordering, money and capacity rules in the database) · [ResponSync](https://github.com/NINJA981/RS) (flood-response digital twin, I built the backend) · OpenShield (dependency and licence risk scanner with SBOM export).
+[VADA](https://github.com/NINJA981/vada) (voice RAG with hybrid retrieval, benchmarked) · SafeCanteen (canteen pre-ordering, money and capacity rules in the database) · [ResponSync](https://github.com/NINJA981/RS) (flood-response digital twin, I built the backend) · OpenShield (dependency and licence risk scanner with SBOM export).
 
 %(div)s
 ## Stack
@@ -210,13 +196,12 @@ _Updating soon._
 </div>
 """ % {
     "hero": pic("hero", "Sai Charan, software and AI engineer in Chennai. Software, AI systems, edge hardware."),
-    "numbers": pic("numbers", "5 products built, 2,500+ automated tests across projects, 5 podium finishes, 1 client store."),
+    "numbers": pic("numbers", "5 products built, 2,500+ automated tests across projects, 5 podium finishes."),
     "site": SITE,
     "div": divider(),
     "w1": row(*work),
     "w2": row(*work2),
     "w3": row(*work3),
-    "c1": row(*client),
     "arch1": pic("arch-classiq", "ClassIQ pipeline: Raspberry Pi 5 recorder, Express 5 API with Socket.IO, speech-to-text for Indian languages, LLM bilingual quizzes, PostgreSQL with BullMQ jobs, Next.js PWA."),
     "arch2": pic("arch-jarvis", "JARVIS: wake word and speech recognition feed a supervisor that delegates to eight specialist agents, every action passes a permission gate, then 11 MCP servers act on the Windows PC. A model router connects Claude, OpenAI, Gemini and Ollama."),
     "stack": pic("stack", "Languages: TypeScript, Python, Java, Kotlin, SQL, C. Web: React, Next.js, Node.js, Express, Fastify, Tailwind. Data: PostgreSQL, pgvector, Redis, BullMQ, Supabase, SQLite, Firebase. AI: OpenAI, Gemini, Claude, Ollama, RAG, speech-to-text, MCP, n8n. Infra: Docker, GitHub Actions, Cloudflare, Vercel, Raspberry Pi, Linux."),

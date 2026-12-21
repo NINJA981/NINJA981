@@ -9,12 +9,12 @@
 <b>Open to on-site internships · Chennai</b><br>
 B.E. CSE '29 at Sathyabama (CGPA 8.76) · Machine Learning Intern at BenX Solutions · Back End Developer at <a href="https://www.loopfound.in/">LoopFound</a>
 
-<a href="#selected-work">Selected work</a> · <a href="#how-it-works">How it works</a> · <a href="#client-work">Client work</a> · <a href="#stack">Stack</a> · <a href="#wins">Wins</a> · <a href="#live">Live</a> · <a href="#contact">Contact</a>
+<a href="#selected-work">Selected work</a> · <a href="#how-it-works">How it works</a> · <a href="#other-work">Other work</a> · <a href="#stack">Stack</a> · <a href="#wins">Wins</a> · <a href="#live">Live</a> · <a href="#contact">Contact</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/numbers-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/brand/numbers-light.svg">
-  <img alt="5 products built, 2,500+ automated tests across projects, 5 podium finishes, 1 client store." src="./assets/brand/numbers-light.svg" width="100%">
+  <img alt="5 products built, 2,500+ automated tests across projects, 5 podium finishes." src="./assets/brand/numbers-light.svg" width="100%">
 </picture>
 
 </div>
@@ -154,28 +154,9 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 </picture>
 </div>
 
-## Client work
+## Other work
 
-A production store built for a real business, with real payments:
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://charan.loopfound.in/">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/card-methagu-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/card-methagu-light.svg">
-  <img alt="Methagu Karuppatti, from the real store: the Tamil and English logo, palm jaggery boiling in a cauldron, a jaggery block and a palm grove" src="./assets/brand/card-methagu-light.svg" width="100%">
-</picture>
-</a>
-<p><b>Methagu Karuppatti <sup>client work</sup></b><br>Bilingual (English and Tamil) palm jaggery store. Razorpay and cash on delivery, coupons, refunds, GST invoices, admin analytics.</p>
-<p><sub><b>about 73 tests · Playwright with accessibility checks · CSP, CSRF, rate limiting</b></sub></p>
-<p><code>Next.js</code> <code>Drizzle</code> <code>PostgreSQL</code> <code>Razorpay</code></p>
-</td>
-</tr>
-</table>
-
-**Also built:** [VADA](https://github.com/NINJA981/vada) (voice RAG with hybrid retrieval, benchmarked) · SafeCanteen (canteen pre-ordering, money and capacity rules in the database) · [ResponSync](https://github.com/NINJA981/RS) (flood-response digital twin, I built the backend) · OpenShield (dependency and licence risk scanner with SBOM export).
+[VADA](https://github.com/NINJA981/vada) (voice RAG with hybrid retrieval, benchmarked) · SafeCanteen (canteen pre-ordering, money and capacity rules in the database) · [ResponSync](https://github.com/NINJA981/RS) (flood-response digital twin, I built the backend) · OpenShield (dependency and licence risk scanner with SBOM export).
 
 <div align="center">
 <picture>
@@ -239,9 +220,9 @@ A production store built for a real business, with real payments:
 
 <!-- LANG:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=027185cc">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=027185cc">
-  <img alt="Language share across public repos: TypeScript 70.5%, Python 17.1%, Kotlin 7.0%, JavaScript 4.7%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=027185cc" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=8b2728c7">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=8b2728c7">
+  <img alt="Language share across public repos: TypeScript 69.1%, Python 18.3%, Kotlin 7.5%, JavaScript 4.4%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=8b2728c7" width="100%">
 </picture>
 <!-- LANG:END -->
 

@@ -245,46 +245,6 @@ def visionnav(theme):
     return finish(d, "card-visionnav")
 
 
-def store(theme, key, eyebrow, title, desc, swatches, lang_chip, pay_chip):
-    d = base(theme, eyebrow, title, desc)
-    t = d.t
-    d.rect(34, 58, 532, 26, 8, fill=t["surface2"], stroke=t["border"])
-    circ(d, 52, 71, 6, fill=t["accent"])
-    d.rect(68, 66, 70, 10, 5, fill=t["border"])
-    d.rect(300, 66, 36, 10, 5, fill=t["border"])
-    d.rect(346, 66, 36, 10, 5, fill=t["border"])
-    cw = 44 if len(lang_chip) <= 2 else 70
-    d.rect(512 - cw, 62, cw, 18, 9, fill="none", stroke=t["accent"], sw=1.2)
-    d.text(512 - cw / 2, 75, lang_chip, "mono", 10, t["accent"], weight=700, anchor="middle", ls=1)
-    d.add('<path d="M532 66 h14 l-2 10 h-10 z" fill="none" stroke="%s" stroke-width="1.6"/>' % t["muted"])
-    circ(d, 548, 64, 5, fill=t["accent"])
-    # banner
-    gid = d.uid("b")
-    d.d('<linearGradient id="%s" x1="0" x2="1"><stop offset="0" stop-color="%s"/><stop offset="1" stop-color="%s"/></linearGradient>' % (gid, swatches[0], swatches[1]))
-    d.add('<rect x="34" y="96" width="532" height="58" rx="10" fill="url(#%s)" opacity="0.9"/>' % gid)
-    d.rect(52, 112, 150, 12, 6, fill="#ffffff", extra='fill-opacity="0.85"')
-    d.rect(52, 132, 96, 8, 4, fill="#ffffff", extra='fill-opacity="0.5"')
-    # product grid
-    for i in range(4):
-        x = 34 + i * 138
-        d.rect(x, 168, 122, 112, 10, fill=t["surface2"], stroke=t["border"])
-        d.rect(x + 8, 176, 106, 58, 6, fill=swatches[(i + 1) % len(swatches)], extra='fill-opacity="0.85"')
-        d.rect(x + 8, 242, 70, 7, 3.5, fill=t["border"])
-        d.rect(x + 8, 256, 40, 7, 3.5, fill=t["muted"], extra='fill-opacity="0.6"')
-        d.rect(x + 82, 252, 32, 16, 8, fill=t["accent"], extra='fill-opacity="0.25"', stroke=t["accent"], sw=1)
-    pw = 96 if len(pay_chip) <= 8 else 150
-    d.rect(34, 290, pw, 22, 11, fill="none", stroke=t["border"], sw=1.2)
-    d.text(34 + pw / 2, 305, pay_chip, "mono", 11, t["muted"], weight=700, anchor="middle", ls=1)
-    d.text(566, 305, "CHECKOUT  ·  ADMIN  ·  WORKER", "mono", 11, t["muted"], weight=600, anchor="end", ls=1)
-    return finish(d, key)
-
-
-def methagu(theme):
-    return store(theme, "card-methagu", "CLIENT  ·  COMMERCE", "Methagu Karuppatti store",
-                 "A bilingual English and Tamil palm jaggery store with checkout and admin.",
-                 ["#8a5a2b", "#d7a24a", "#5b3a1e", "#b87a36", "#6b8f3a"], "EN | TA", "RAZORPAY  +  COD")
-
-
 def build_all():
     out = []
     for th in ("dark", "light"):
