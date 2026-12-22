@@ -220,9 +220,9 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 
 <!-- LANG:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=8b2728c7">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=8b2728c7">
-  <img alt="Language share across public repos: TypeScript 69.1%, Python 18.3%, Kotlin 7.5%, JavaScript 4.4%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=8b2728c7" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=dc9d9869">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=dc9d9869">
+  <img alt="Language share across public repos: TypeScript 69.5%, Python 18.1%, Kotlin 7.4%, JavaScript 4.3%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=dc9d9869" width="100%">
 </picture>
 <!-- LANG:END -->
 
