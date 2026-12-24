@@ -231,7 +231,8 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
-- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Centre the role permission checkboxes under their headings · today
+- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Stop the flicker on first load, and add crew photos and answers · today
+- **[Termix](https://github.com/NINJA981/Termix)**: Merge branch 'dev-27.1.0' into fix/ask-username-override · today
 - **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: Sync tracks/cr-agent to ReeganKumaran main (9c7f3ff). · 2 weeks ago
 - **[LeetX](https://github.com/NINJA981/LeetX)**: feat(update): in-popup update-available banner · 4 weeks ago
 <!-- ACTIVITY:END -->
