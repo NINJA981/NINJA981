@@ -220,9 +220,9 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 
 <!-- LANG:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=580b37fb">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=580b37fb">
-  <img alt="Language share across public repos: TypeScript 69.8%, Python 18.2%, Kotlin 7.1%, JavaScript 4.2%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=580b37fb" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=a3f9464e">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=a3f9464e">
+  <img alt="Language share across public repos: TypeScript 69.8%, Python 18.2%, Kotlin 7.1%, JavaScript 4.2%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=a3f9464e" width="100%">
 </picture>
 <!-- LANG:END -->
 
@@ -231,7 +231,8 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
-- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Merge security: fixes from the audit and red team · today
+- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Merge pull request \#3 from NINJA981/meeting-invite-label · yesterday
+- **[yii2](https://github.com/NINJA981/yii2)**: Exercise native retry without resetting validation state · yesterday
 - **[Termix](https://github.com/NINJA981/Termix)**: Merge branch 'dev-27.1.0' into fix/ask-username-override · yesterday
 - **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: Sync tracks/cr-agent to ReeganKumaran main (9c7f3ff). · 2 weeks ago
 - **[LeetX](https://github.com/NINJA981/LeetX)**: feat(update): in-popup update-available banner · 4 weeks ago
