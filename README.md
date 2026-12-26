@@ -231,11 +231,10 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
-- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Merge pull request \#3 from NINJA981/meeting-invite-label · yesterday
-- **[yii2](https://github.com/NINJA981/yii2)**: Exercise native retry without resetting validation state · yesterday
-- **[Termix](https://github.com/NINJA981/Termix)**: Merge branch 'dev-27.1.0' into fix/ask-username-override · yesterday
-- **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: Sync tracks/cr-agent to ReeganKumaran main (9c7f3ff). · 2 weeks ago
-- **[LeetX](https://github.com/NINJA981/LeetX)**: feat(update): in-popup update-available banner · 4 weeks ago
+- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Merge pull request \#6 from NINJA981/scan-counter · yesterday
+- **[yii2](https://github.com/NINJA981/yii2)**: Clarify selection input name matching and shared-name behavior (\#18090) · today
+- **[Termix](https://github.com/NINJA981/Termix)**: Merge branch 'dev-27.1.0' into fix/ask-username-override · 2 days ago
+- **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: Sync tracks/cr-agent to ReeganKumaran main (9c7f3ff). · 3 weeks ago
 <!-- ACTIVITY:END -->
 
 <details>
