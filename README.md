@@ -231,8 +231,9 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
-- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Merge saver-mode: free plan mode with one switch for quick refreshing · yesterday
-- **[yii2](https://github.com/NINJA981/yii2)**: Clarify selection input name matching and shared-name behavior (\#18090) · yesterday
+- **[tlm-releases](https://github.com/NINJA981/tlm-releases)**: Released TLM 0.2.0 · today
+- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Merge event-flow: vote, decision, approval, and only then into Work · yesterday
+- **[yii2](https://github.com/NINJA981/yii2)**: Clarify selection input name matching and shared-name behavior (\#18090) · 2 days ago
 - **[Termix](https://github.com/NINJA981/Termix)**: Merge branch 'dev-27.1.0' into fix/ask-username-override · 3 days ago
 - **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: Sync tracks/cr-agent to ReeganKumaran main (9c7f3ff). · 3 weeks ago
 <!-- ACTIVITY:END -->
