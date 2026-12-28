@@ -220,9 +220,9 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 
 <!-- LANG:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=1d58d329">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=1d58d329">
-  <img alt="Language share across public repos: TypeScript 69.8%, Python 18.2%, Kotlin 7.1%, JavaScript 4.2%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=1d58d329" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=6b15f8ce">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=6b15f8ce">
+  <img alt="Language share across public repos: TypeScript 69.8%, Python 18.2%, Kotlin 7.1%, JavaScript 4.2%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=6b15f8ce" width="100%">
 </picture>
 <!-- LANG:END -->
 
@@ -231,10 +231,10 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
-- **[yii2](https://github.com/NINJA981/yii2)**: Merge upstream master after PHPStan baseline fix · yesterday
-- **[tlm-releases](https://github.com/NINJA981/tlm-releases)**: Released TLM 0.2.0 · today
-- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Merge event-flow: vote, decision, approval, and only then into Work · yesterday
-- **[Termix](https://github.com/NINJA981/Termix)**: Merge branch 'dev-27.1.0' into fix/ask-username-override · 4 days ago
+- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Join page: both films in full 1080p · today
+- **[yii2](https://github.com/NINJA981/yii2)**: Merge upstream master after PHPStan baseline fix · 2 days ago
+- **[tlm-releases](https://github.com/NINJA981/tlm-releases)**: Released TLM 0.2.0 · yesterday
+- **[Termix](https://github.com/NINJA981/Termix)**: Merge branch 'dev-27.1.0' into fix/ask-username-override · 5 days ago
 - **[arena-lab-clash-royale-rl](https://github.com/NINJA981/arena-lab-clash-royale-rl)**: Sync tracks/cr-agent to ReeganKumaran main (9c7f3ff). · 3 weeks ago
 <!-- ACTIVITY:END -->
 
