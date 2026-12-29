@@ -231,10 +231,10 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
-- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Join page: Tomorrow sleeps on it, and poking your idea opens the film, wide on laptops an… · today
+- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Join page: Tomorrow sleeps on it, and poking your idea opens the film, wide on laptops an… · yesterday
 - **[spr](https://github.com/NINJA981/spr)**: Fix portable no-op Git editor for amend and rebase · yesterday
-- **[yii2](https://github.com/NINJA981/yii2)**: Merge upstream master after PHPStan baseline fix · 2 days ago
-- **[tlm-releases](https://github.com/NINJA981/tlm-releases)**: Released TLM 0.2.0 · yesterday
+- **[yii2](https://github.com/NINJA981/yii2)**: Merge upstream master after PHPStan baseline fix · 3 days ago
+- **[tlm-releases](https://github.com/NINJA981/tlm-releases)**: Released TLM 0.2.0 · 2 days ago
 - **[Termix](https://github.com/NINJA981/Termix)**: Merge branch 'dev-27.1.0' into fix/ask-username-override · 5 days ago
 <!-- ACTIVITY:END -->
 
