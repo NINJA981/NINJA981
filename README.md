@@ -220,9 +220,9 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 
 <!-- LANG:START -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=6b15f8ce">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=6b15f8ce">
-  <img alt="Language share across public repos: TypeScript 69.8%, Python 18.2%, Kotlin 7.1%, JavaScript 4.2%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=6b15f8ce" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live/languages-dark.svg?v=a62def0a">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/live/languages-light.svg?v=a62def0a">
+  <img alt="Language share across public repos: TypeScript 70.0%, Python 18.1%, Kotlin 7.1%, JavaScript 4.1%, Jupyter Notebook 0.7%" src="./assets/live/languages-light.svg?v=a62def0a" width="100%">
 </picture>
 <!-- LANG:END -->
 
@@ -231,11 +231,11 @@ Currently looking for an **on-site software, backend or AI internship in Chennai
 **Recently shipped** (public repositories, refreshed automatically)
 
 <!-- ACTIVITY:START -->
-- **[Plugin-SSH-Terminal](https://github.com/NINJA981/Plugin-SSH-Terminal)**: docs: note Bash output highlighting consistency · 2 days ago
+- **[Plugin-SSH-Terminal](https://github.com/NINJA981/Plugin-SSH-Terminal)**: Merge upstream main to incorporate minimatch audit fix · 2 days ago
 - **[tlm-releases](https://github.com/NINJA981/tlm-releases)**: Released TLM 0.2.1 · 2 days ago
-- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Join page: Tomorrow sleeps on it, and poking your idea opens the film, wide on laptops an… · 3 days ago
+- **[hwi-sist](https://github.com/NINJA981/hwi-sist)**: Join page: Tomorrow sleeps on it, and poking your idea opens the film, wide on laptops an… · 4 days ago
 - **[spr](https://github.com/NINJA981/spr)**: Fix portable no-op Git editor for amend and rebase · 4 days ago
-- **[yii2](https://github.com/NINJA981/yii2)**: Merge upstream master after PHPStan baseline fix · 5 days ago
+- **[yii2](https://github.com/NINJA981/yii2)**: Merge upstream master after PHPStan baseline fix · 6 days ago
 <!-- ACTIVITY:END -->
 
 <details>
